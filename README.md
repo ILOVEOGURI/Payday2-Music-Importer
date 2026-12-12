@@ -1,5 +1,5 @@
 Use this at your own risk
-"this mod is not a piracy tool and should not be use a piracy tool"
+"this mod is not a piracy tool and should not be used as a piracy tool"
 
 # PAYDAY 2 Music Importer
 
